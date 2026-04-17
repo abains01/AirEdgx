@@ -1,9 +1,4 @@
 
----
-
-# 🤖 **2. AirEdgX – AI API Testing Platform**
-
-```markdown
 # AirEdgX – AI-Powered API Testing Platform
 
 ## Overview
